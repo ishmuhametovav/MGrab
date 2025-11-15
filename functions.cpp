@@ -154,7 +154,7 @@ std::wstring GetPathToProcess(const std::wstring Link)
 			hr = ppf->Load(Link.c_str(), STGM_READ);
 			if (SUCCEEDED(hr))
 			{
-				hr = psl->GetPath((LPWSTR)Path.c_str(), MAX_PATH, &wfd, SLGP_UNCPRIORITY);
+				hr = psl->GetPath((LPSTR)Path.c_str(), MAX_PATH, &wfd, SLGP_UNCPRIORITY);
 				if (!SUCCEEDED(hr))
 				{
 					ppf->Release();

@@ -1,2 +1,0 @@
-D:\Downloads\visual studio\MGrab(multithread)\x64\Debug\MGrab(multithread).exe
-D:\Downloads\visual studio\MGrab(singlethread)\x64\Debug\MGrab(multithread).exe
